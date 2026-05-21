@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate*
+terraform/.terraformrc
+terraform/terraform.rc
+terraform/*.tfvars
+
+# Docker
+.dockerignore
+.claude

@@ -1,0 +1,23 @@
+subscription_id = "00000000-0000-0000-0000-000000000000"
+
+resource_group_name = "rg-test-gitapp"
+location             = "East US"
+
+app_service_plan_name = "asp-gitapp"
+app_service_name      = "app-gitapp"
+
+container_registry_name = "acrgiapp"
+docker_image_name       = "gitapp"
+docker_image_tag        = "latest"
+
+environment_variables = {
+  "WEBSITES_PORT" = "8000"
+  # ⚠️  REQUIRED: Set these before deploying
+  "GITHUB_PAT"    = ""
+  "WEBHOOK_SECRET" = ""
+  # Optional: Customize if needed
+  "GIT_USER_NAME"    = "bumbac"
+  "GIT_USER_EMAIL"   = "mato.suty@gmail.com"
+  "TOUCHED_FILE"     = "touched.txt"
+  "BOT_COMMIT_PREFIX" = "[bot]"
+}
